@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Overflow</title>
+
+    <style>
+        .box {
+            width: 300px;
+            height: 300px;
+            border: 3px solid steelblue;
+            overflow: scroll;
+            overflow-y: auto;
+        }
+
+        /* #box-1 {
+            overflow: scroll;
+            overflow-x: hidden;
+        } */
+
+        .ellipsis {
+            width: 300px;
+            white-space: nowrap;
+            overflow: hidden;
+            border: 2px solid steelblue;
+            padding: 10px;
+            text-overflow: ellipsis;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <p title="Lorem ipsum, dolor sit amet consectetur adipisicing elit. Voluptatum reiciendis cumque dignissimos doloremque ratione ipsam incidunt voluptate soluta odio dolore. Tenetur nostrum consequuntur numquam, nihil iusto libero deleniti culpa vel." class="ellipsis">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Voluptatum reiciendis cumque dignissimos doloremque ratione ipsam incidunt voluptate soluta odio dolore. Tenetur nostrum consequuntur numquam, nihil iusto libero deleniti culpa vel.</p>
+    </header>
+    <section>
+        <div class="box" id="box-1">
+            <h3>My Text Box 1</h3>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Commodi iure iste cupiditate voluptatibus consectetur, unde nobis reiciendis veritatis quam est perspiciatis. Corrupti dolore itaque ea magni debitis ab officia dolor vero repellat vitae nostrum, quaerat non sequi temporibus quisquam reprehenderit alias omnis sit assumenda odit earum, in recusandae reiciendis. Minus odit ipsa temporibus sequi quo quas aliquam possimus consequuntur corrupti, ea voluptas a, soluta sed et amet maiores nostrum quia, illo quod natus! Deserunt assumenda nisi dignissimos! Sit quidem repudiandae, alias incidunt non illum recusandae excepturi odio nostrum molestias tenetur, quo iste officia cupiditate. Praesentium est aliquid delectus. Illo facere illum veniam magnam quibusdam, in fuga. Totam, corporis cum nisi nesciunt sunt cupiditate inventore quibusdam rem, vero beatae accusantium ipsam, officia magni? Unde voluptatum eos voluptates veniam quis quo beatae perferendis saepe dolore. Distinctio atque voluptate quod, at veritatis earum ab hic iusto consectetur asperiores sapiente id rem veniam, totam rerum eaque, fuga nam debitis modi voluptas placeat! Quos dicta ipsa consequuntur sint! Aliquid dolorum a saepe officiis sint? Tenetur quod, dignissimos ipsa molestias ipsum recusandae aliquid consequatur at quas odio incidunt aspernatur modi voluptate temporibus perspiciatis dolore natus? Praesentium similique non assumenda hic illum recusandae dignissimos porro, asperiores impedit?</p>
+        </div>
+        <div class="box">
+            <h3>My Text Box 2</h3>
+            <p>Voluptatum a fugiat sapiente ratione ab libero mollitia eos nihil itaque nesciunt cumque ea, possimus fugit amet obcaecati veniam! Animi, ipsa eveniet sint impedit perferendis obcaecati accusamus illo ipsum laborum esse explicabo deleniti at consectetur eaque aperiam amet nemo deserunt repellendus mollitia culpa, vero voluptates aliquid nam. Saepe nemo, inventore dignissimos rem nam ex amet aspernatur velit aperiam voluptatem dolores adipisci at reprehenderit a iste totam soluta ab sed deleniti quam, rerum iure? Tempore architecto labore corporis culpa! Distinctio doloribus dolore quidem eaque blanditiis! Eligendi, nulla sed. Veritatis laborum architecto ullam beatae rerum iste quas tempore voluptates molestias laboriosam! Veniam delectus magnam voluptates adipisci? At totam qui quae incidunt laborum necessitatibus quo aspernatur aperiam eius? Neque alias quam beatae rem minus eaque facere? Libero delectus repellat porro molestiae quasi consectetur at quos reprehenderit culpa sunt aliquid perspiciatis assumenda unde aliquam, veritatis corporis incidunt? Magni nesciunt hic nihil accusantium! Exercitationem aliquid facilis dolor sint sed voluptate asperiores reiciendis! Velit harum nulla a quos, dicta fugiat vel consectetur facilis ex animi fugit natus veritatis excepturi quod nisi perspiciatis omnis quidem voluptatum delectus blanditiis reprehenderit ea quibusdam praesentium. Ipsum omnis reiciendis eligendi veniam sed nam! Reprehenderit commodi, quaerat eligendi blanditiis sed facere asperiores!</p>
+        </div>
+        <div class="box">
+            <h3>Text Box 3</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Suscipit, provident voluptate, quae totam sed facilis molestiae natus adipisci perspiciatis ab exercitationem ducimus harum sequi fuga voluptatem asperiores magnam eius fugit.</p>
+        </div>
+    </section>
+</body>
+</html>
