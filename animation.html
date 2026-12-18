@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Animation</title>
+
+    <style>
+        .box {
+            width: 150px;
+            height: 150px;
+            background: tomato;
+            color: white;
+            border-radius: 8px;
+
+            margin: 300px auto;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            transition: .5s;
+        }
+
+        .box:hover {
+            /* CSS Rotate */
+            /* transform: rotate(45deg); */
+
+            /* CSS Scale */
+            /* transform: scale(1.5); */
+            /* transform: skewX(20deg); */
+            /* transform: skewY(20deg); */
+
+            /* CSS Translate */
+            /* transform: translateX(100px); */
+            /* transform: translateY(50px); */
+            /* transform: translateX(50px); */
+
+            /* Multiple Properties Transition */
+            width: 250px;
+            height: 150px;
+            background: royalblue;
+            transform: rotate(5deg);
+        }
+    </style>
+</head>
+<body>
+    <div class="box">Rotate Me</div>
+</body>
+</html>
