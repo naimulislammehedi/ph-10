@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Variable</title>
+
+    <style>
+        :root {
+            --primary-color: #2563eb; 
+            --secondary-color: #64748b; 
+            --font-size: 18px; 
+            --container-width: 1200px; 
+            --border-radius: 10px; 
+        }
+
+        h1 {
+            color: var(--primary-color);
+        }
+
+        button {
+            background-color: var(--primary-color);
+            border-radius: var(--border-radius);
+            padding: 20px 40px;
+            border: none;
+            color: white;
+            font-size: var(--font-size);
+        }
+
+        /* Fallback Value */
+        h2 {
+            color: var(--heading-color, red);
+        }
+
+        /* calc(): CSS mathematical function */
+        .box {
+            /* width: 200px; */
+            /* width: calc(100px + 100px); */
+            /* width: calc(100% - 200px); */
+            /* width: calc(100px * 2); */
+            width: calc(400px / 2);
+            height: 200px;
+
+            background-color: var(--primary-color);
+            margin: 200px auto;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: var(--font-size);
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <h1>CSS Variable</h1>
+
+    <h2>Another example of CSS Variable</h2>
+    
+    <button>Buy Now</button>
+
+    <div class="box">Box</div>
+</body>
+</html>
